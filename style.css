@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: #f0f8ff;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-size: 28px;
+}
+
+.padroes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.padrao-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    border: 2px solid #3498db;
+}
+
+.padrao-card h3 {
+    color: #2980b9;
+    margin-bottom: 15px;
+    font-size: 16px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+pre {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 12px;
+    line-height: 1.2;
+    overflow-x: auto;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#arvoreNatal {
+    color: #27ae60;
+    border-color: #27ae60;
+}
+
+.padrao-card:nth-child(16) {
+    border-color: #27ae60;
+    grid-column: span 2;
+}
+
+@media (max-width: 768px) {
+    .padroes-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+    
+    .padrao-card:nth-child(16) {
+        grid-column: span 1;
+    }
+    
+    pre {
+        font-size: 10px;
+    }
+}
